@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luxury Eyewear Home</title>
+<!-- Material Symbols Link -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Manrope & Playfair Display for Serif elegance -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#9f8860",
+              "background-light": "#ffffff",
+              "background-dark": "#18181b",
+              "charcoal": "#0A0A0A",
+              "stone-light": "#f5f5f4",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"],
+              "serif": ["Playfair Display", "serif"],
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        /* Custom thin scrollbar if needed, though standard iOS is fine */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-charcoal dark:text-stone-100">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto shadow-2xl bg-background-light dark:bg-background-dark">
+<!-- TopAppBar (Modified for Transparent Overlay effect initially, but distinct here for clarity) -->
+<header class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4 bg-transparent/0 backdrop-blur-[2px] max-w-md mx-auto transition-all duration-300">
+<!-- Left: Hamburger -->
+<button aria-label="Menu" class="flex size-10 items-center justify-start text-charcoal dark:text-white">
+<span class="material-symbols-outlined !text-[28px] !font-light">menu</span>
+</button>
+<!-- Center: Logo -->
+<div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+<h1 class="text-charcoal dark:text-white tracking-[0.2em] text-lg font-bold font-display uppercase">LUMIER</h1>
+</div>
+<!-- Right: Search & Cart -->
+<div class="flex items-center gap-4">
+<button aria-label="Search" class="flex size-10 items-center justify-end text-charcoal dark:text-white">
+<span class="material-symbols-outlined !text-[24px] !font-light">search</span>
+</button>
+<button aria-label="Cart" class="relative flex size-10 items-center justify-end text-charcoal dark:text-white">
+<span class="material-symbols-outlined !text-[24px] !font-light">shopping_bag</span>
+<!-- Optional Notification Dot -->
+<span class="absolute top-2 right-0 h-2 w-2 rounded-full bg-primary border border-white dark:border-black"></span>
+</button>
+</div>
+</header>
+<!-- HeroSection (Full bleed vertical) -->
+<section class="relative w-full h-[85vh] min-h-[600px] overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center bg-no-repeat" data-alt="Fashion model wearing luxury oversized sunglasses looking away against a soft neutral background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCU9jzzTBnqu0heZ2iieKqldMEfsma2x4Kp4oIxH1qF5_zTVUy7RzUxq_s9qrcFLUpey4zEdeybGHg3oZYreympXWPmVZeheGAV-NDHCLmzLLAVpE686sYGcFTUxZDNTw2QxvodPvVBpAxAvTH3YIY2hd9DjKrOU0RZTASJhHPSRFJZee69ekXMqRj6hA2uzl94AfJWDrzREzMSzDkcazWiPsw5donFVNLIh3Om6AKHPujKv4aL5Pfcz_cKUZP8gtLE-wFUr2JbsZA');">
+<!-- Overlay Gradient for text readability -->
+<div class="absolute inset-0 bg-gradient-to-b from-white/10 via-transparent to-black/40"></div>
+</div>
+<!-- Hero Content -->
+<div class="absolute bottom-0 w-full p-8 pb-12 flex flex-col items-center text-center gap-6">
+<div class="space-y-2">
+<p class="text-stone-200 text-xs font-medium tracking-[0.3em] uppercase">New Season</p>
+<h2 class="text-white text-4xl md:text-5xl font-serif font-medium leading-tight tracking-tight">
+                        The Summer<br/><span class="italic font-light">Edit</span>
+</h2>
+</div>
+<button class="group relative flex items-center justify-center h-12 px-8 bg-primary hover:bg-[#8e7955] text-white text-sm font-bold tracking-[0.15em] rounded transition-all duration-300 w-full max-w-[240px]">
+<span class="relative z-10">SHOP COLLECTION</span>
+</button>
+</div>
+</section>
+<!-- ActionPanel / Brand Story -->
+<section class="relative bg-background-light dark:bg-background-dark py-20 px-8">
+<div class="flex flex-col items-center text-center gap-8 max-w-sm mx-auto">
+<div class="w-px h-12 bg-primary/40"></div> <!-- Decorative vertical line -->
+<div class="space-y-4">
+<h3 class="text-charcoal dark:text-stone-100 text-2xl font-serif leading-tight">
+                        Visionary Craftsmanship
+                    </h3>
+<p class="text-stone-500 dark:text-stone-400 text-base font-light leading-relaxed font-display">
+                        Designed in Italy, our frames merge timeless silhouettes with modern precision. Each piece is a testament to the art of seeing differently.
+                    </p>
+</div>
+<a class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-charcoal dark:text-stone-200 border-b border-charcoal/20 pb-1 hover:border-primary hover:text-primary transition-colors" href="#">
+                    Read Our Story
+                    <span class="material-symbols-outlined !text-[16px]">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- New Arrivals Carousel (Generated Component for extra content value) -->
+<section class="bg-stone-50 dark:bg-[#1c1c20] py-16 pl-8 overflow-hidden">
+<div class="flex justify-between items-end pr-8 mb-8">
+<h3 class="text-lg font-bold uppercase tracking-widest text-charcoal dark:text-white">Curated</h3>
+<a class="text-xs text-stone-500 hover:text-primary transition-colors" href="#">View All</a>
+</div>
+<!-- Horizontal Scroll Container -->
+<div class="flex overflow-x-auto gap-6 pb-8 pr-8 hide-scrollbar snap-x snap-mandatory">
+<!-- Card 1 -->
+<div class="min-w-[240px] snap-center group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden rounded mb-4 bg-stone-200">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Close up of gold rimmed aviator sunglasses on a marble surface" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBfJRgPvKtmS4OhvEhn7L_bDeyaG00j0rZ9ExA4btfHfABVoTDLggM3nGOGHUMbrsxIyCXiCv1lf6P9nGMQBpfYboy6ZSGoX2XhRuBzF27TFPnyw7DtlBz1I_KcAOHjUxeT9eMZh_lFNNgayvlJu7HJ8GOtgDooe45mnj6PDoTtfjepE4R1ZTA2Tw2PZZ82Z0I8mLsFANn4rqWX_d1UkRtVH8aOkPYDYc246QJQjLBkRofMg10ufq9twOLvgqOqEulad34ibKjPqUM');"></div>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/60 backdrop-blur-sm px-2 py-1 text-[10px] uppercase font-bold tracking-wider">New</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-sm font-bold text-charcoal dark:text-stone-100">The Monarch</h4>
+<p class="text-xs text-stone-500 mt-1">Tortoise Shell</p>
+</div>
+<span class="text-sm font-medium text-charcoal dark:text-stone-100">$320</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="min-w-[240px] snap-center group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden rounded mb-4 bg-stone-200">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Black oversized sunglasses isolated on a beige background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCcy0jTXlimOHZ9hjuz5Gt0Osr3Plbs5BFSwylWjDt-6nYkugYX4LAhQH3_dJSu6fw_tuwYMZwQR8WhVsQWyhxgxhMvRzuJ5w4-2AuV7WWO3u0TXZWR4Vit2GF9oeIbGLZ-9zhOsOOeEBRyH9f42UCmEryjoQatt1YJAOxqMlyaStiS_GD1rDscE4CuZnp8wQj7CcCuNfyLOtWQBgPNRKB3Bmg3PUHJz2fLpM89j2HBHpy7B4n47bvydFWlRS3WAD2g_2SeFMLtdBI');"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-sm font-bold text-charcoal dark:text-stone-100">Midnight V</h4>
+<p class="text-xs text-stone-500 mt-1">Matte Black</p>
+</div>
+<span class="text-sm font-medium text-charcoal dark:text-stone-100">$280</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="min-w-[240px] snap-center group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden rounded mb-4 bg-stone-200">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Geometric shaped metal sunglasses on a model" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDaqeuVDfrmIAn4uFhNgjSXFMyv6RnSRtttqUu2vFX3jwPlq8M5icfgtTdWmVvi1Hag7t-KOhenKevsP7mHxs6AmJQXxKCUN_9ZKpEsDM24oYSWkM0tFpsmB96H2FAPgRReWWSa4SotSckMjVWlGdkJsOW16MV23mncDtrYYLJJo9aJPYhIENtslWTPgR3u7j05phty62eQQZXqZrVUQHPVxZx4uGhtrGEvnVcZX3swbqlORQBw1prgYUuUNkCGgw47qO05_JVqRmI');"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-sm font-bold text-charcoal dark:text-stone-100">Aviator X</h4>
+<p class="text-xs text-stone-500 mt-1">Gold &amp; Green</p>
+</div>
+<span class="text-sm font-medium text-charcoal dark:text-stone-100">$350</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Spacer for Bottom Nav -->
+<div class="h-24 bg-background-light dark:bg-background-dark"></div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full max-w-md bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-t border-stone-100 dark:border-stone-800 pb-safe pt-2 px-2 z-50">
+<div class="flex justify-around items-end h-16 pb-2">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center gap-1 w-16 group" href="#">
+<span class="material-symbols-outlined !text-[26px] text-primary dark:text-primary font-variation-settings-'FILL'1">home</span>
+<span class="text-[10px] font-medium tracking-wide text-primary">Home</span>
+</a>
+<!-- Shop -->
+<a class="flex flex-col items-center gap-1 w-16 group" href="#">
+<span class="material-symbols-outlined !text-[26px] text-stone-400 group-hover:text-charcoal dark:group-hover:text-stone-200 transition-colors font-light">storefront</span>
+<span class="text-[10px] font-medium tracking-wide text-stone-400 group-hover:text-charcoal dark:group-hover:text-stone-200 transition-colors">Shop</span>
+</a>
+<!-- Search -->
+<a class="flex flex-col items-center gap-1 w-16 group" href="#">
+<span class="material-symbols-outlined !text-[26px] text-stone-400 group-hover:text-charcoal dark:group-hover:text-stone-200 transition-colors font-light">search</span>
+<span class="text-[10px] font-medium tracking-wide text-stone-400 group-hover:text-charcoal dark:group-hover:text-stone-200 transition-colors">Search</span>
+</a>
+<!-- Cart -->
+<a class="flex flex-col items-center gap-1 w-16 group" href="#">
+<span class="material-symbols-outlined !text-[26px] text-stone-400 group-hover:text-charcoal dark:group-hover:text-stone-200 transition-colors font-light">shopping_bag</span>
+<span class="text-[10px] font-medium tracking-wide text-stone-400 group-hover:text-charcoal dark:group-hover:text-stone-200 transition-colors">Cart</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center gap-1 w-16 group" href="#">
+<span class="material-symbols-outlined !text-[26px] text-stone-400 group-hover:text-charcoal dark:group-hover:text-stone-200 transition-colors font-light">person</span>
+<span class="text-[10px] font-medium tracking-wide text-stone-400 group-hover:text-charcoal dark:group-hover:text-stone-200 transition-colors">Profile</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

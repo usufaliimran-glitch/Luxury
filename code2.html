@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luxe Optics - Designer Eyewear</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#9f8860",
+                        "background-light": "#ffffff",
+                        "background-dark": "#18181b",
+                        "charcoal": "#0A0A0A",
+                        "charcoal-light": "#7e7667",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+        
+        .glass-header {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        
+        .dark .glass-header {
+            background: rgba(24, 24, 27, 0.9);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-charcoal dark:text-white font-display antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<!-- Sticky Header -->
+<header class="glass-header sticky top-0 z-50 flex items-center justify-between px-6 py-4 border-b border-gray-100 dark:border-gray-800 transition-colors duration-300">
+<!-- Empty left for balance, or menu -->
+<div class="flex size-10 items-center justify-start text-charcoal dark:text-white">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</div>
+<h1 class="text-xl tracking-[0.2em] font-bold text-center flex-1 font-display text-charcoal dark:text-white">LUXE OPTICS</h1>
+<div class="flex size-10 items-center justify-end">
+<button class="relative text-charcoal dark:text-white transition-colors hover:text-primary">
+<span class="material-symbols-outlined text-[24px]">shopping_bag</span>
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-white">2</span>
+</button>
+</div>
+</header>
+<!-- Clean Filters -->
+<div class="sticky top-[73px] z-40 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm w-full py-4 pl-6 border-b border-transparent transition-all duration-300">
+<div class="flex gap-8 overflow-x-auto no-scrollbar pr-6 items-center">
+<!-- Active Filter -->
+<button class="flex-shrink-0 flex flex-col items-center gap-1 group">
+<span class="text-primary font-medium text-sm tracking-wide">All</span>
+<span class="w-1 h-1 rounded-full bg-primary"></span>
+</button>
+<!-- Inactive Filters -->
+<button class="flex-shrink-0 flex flex-col items-center gap-1 group">
+<span class="text-charcoal-light dark:text-gray-400 font-medium text-sm tracking-wide group-hover:text-primary transition-colors">New In</span>
+<span class="w-1 h-1 rounded-full bg-transparent group-hover:bg-primary/50 transition-colors"></span>
+</button>
+<button class="flex-shrink-0 flex flex-col items-center gap-1 group">
+<span class="text-charcoal-light dark:text-gray-400 font-medium text-sm tracking-wide group-hover:text-primary transition-colors">Aviator</span>
+<span class="w-1 h-1 rounded-full bg-transparent group-hover:bg-primary/50 transition-colors"></span>
+</button>
+<button class="flex-shrink-0 flex flex-col items-center gap-1 group">
+<span class="text-charcoal-light dark:text-gray-400 font-medium text-sm tracking-wide group-hover:text-primary transition-colors">Cat-Eye</span>
+<span class="w-1 h-1 rounded-full bg-transparent group-hover:bg-primary/50 transition-colors"></span>
+</button>
+<button class="flex-shrink-0 flex flex-col items-center gap-1 group">
+<span class="text-charcoal-light dark:text-gray-400 font-medium text-sm tracking-wide group-hover:text-primary transition-colors">Wayfarer</span>
+<span class="w-1 h-1 rounded-full bg-transparent group-hover:bg-primary/50 transition-colors"></span>
+</button>
+<button class="flex-shrink-0 flex flex-col items-center gap-1 group">
+<span class="text-charcoal-light dark:text-gray-400 font-medium text-sm tracking-wide group-hover:text-primary transition-colors">Round</span>
+<span class="w-1 h-1 rounded-full bg-transparent group-hover:bg-primary/50 transition-colors"></span>
+</button>
+</div>
+</div>
+<!-- Product Grid -->
+<main class="flex-1 px-5 pt-6">
+<div class="grid grid-cols-2 gap-x-5 gap-y-10">
+<!-- Card 1 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-gray-50 dark:bg-zinc-800 rounded-sm overflow-hidden isolate">
+<!-- Wishlist Icon -->
+<button class="absolute top-3 right-3 z-20 text-charcoal/40 dark:text-white/40 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<!-- Image -->
+<div class="w-full h-full bg-center bg-contain bg-no-repeat transition-transform duration-700 group-hover:scale-105" data-alt="Gold wireframe aviator sunglasses on white background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD0xdh8c8KjoNxE5_9nKutShqnz5ip_uU4tNoy7W9RTe02FCTvE5Y7J2JV5r_kXzea5yg5hDNjv0JvI6Kz3NNgO9bB1IlDqvepoujpLdNT7I3E_ZT4wBdeaehZtLtHhgP-UcGVddI4JKFq4DwdC3P_Ko9tm3CMjf07lNixVadDLcH_XUCuS-H1WuTTa74bNwkn4bRqm1SUBfcU6zB-oUfOQTOryE7QgNNTbYzgHN2TDY1lBQ59gqqdqXjRFCMMApCd7TfnVRhB-_cA");'>
+</div>
+<!-- Hover Overlay/Interaction Hint -->
+<div class="absolute bottom-3 left-0 right-0 flex justify-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal dark:bg-white"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal/30 dark:bg-white/30"></div>
+</div>
+</div>
+<div class="flex flex-col gap-1 items-start">
+<h3 class="font-serif text-base tracking-wider text-charcoal dark:text-white uppercase leading-tight">Gucci</h3>
+<p class="text-xs font-medium text-charcoal-light dark:text-gray-400">1955 Horsebit Aviator</p>
+<p class="text-sm font-bold text-primary mt-1">$450</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-gray-50 dark:bg-zinc-800 rounded-sm overflow-hidden isolate">
+<button class="absolute top-3 right-3 z-20 text-charcoal/40 dark:text-white/40 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="w-full h-full bg-center bg-contain bg-no-repeat transition-transform duration-700 group-hover:scale-105" data-alt="Black thick frame cat-eye sunglasses isolated" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB7NeU9Z1KLFTlDK3RI_zGm594MG8n8IUuHhSXZy5RijxMFXX56o4SeQGM7LjwKzLB85Ty5UAaOPHTGDgFG73BG3Gnk1QHGWZFVIC6a-jOvL1cApq_qF7wJ6CmQot6aw4xWa3SQQXwsmLtaPrQ1XU881eLiUFAyr83DXlHYn2QYATeeAPpVLTuTcLTxv-aWuWdPPcfBk-LZD26I10kUQJEu--Q1Zd7ym7ltJdaFBtinmnFmKlacUxwp1Cu8tWGAjgLdfIiJtH2CvW4");'>
+</div>
+<div class="absolute bottom-3 left-0 right-0 flex justify-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal dark:bg-white"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal/30 dark:bg-white/30"></div>
+</div>
+</div>
+<div class="flex flex-col gap-1 items-start">
+<h3 class="font-serif text-base tracking-wider text-charcoal dark:text-white uppercase leading-tight">Saint Laurent</h3>
+<p class="text-xs font-medium text-charcoal-light dark:text-gray-400">SL 276 Mica</p>
+<p class="text-sm font-bold text-primary mt-1">$380</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-gray-50 dark:bg-zinc-800 rounded-sm overflow-hidden isolate">
+<button class="absolute top-3 right-3 z-20 text-charcoal/40 dark:text-white/40 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="w-full h-full bg-center bg-contain bg-no-repeat transition-transform duration-700 group-hover:scale-105" data-alt="Tortoise shell round vintage sunglasses studio shot" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvr_pA0zxCcNjm80XQIrJfhp-sfp-Ji-aWjq7bfYMSiPg9NOP6P8vvyzf5AGQRtcEZKL_bPoKuU3qhmSjP0OXgAJ3xubMJ1AP_SUOEX_bWIVsYUGL57aMdygqqo6GAgTI3fJHPZLOkbC-gHOwghiuKh5JyFrrkwGZGC44TAhWG2VFVEUJzQBUcC6EhVQdP3gZfGDyORUOwxwIJeH0IIkp2I48yuzK8j7JAcjUbs71QiJyN3er-b1tgvqhkpmpVx4qf1ewKT2nq0bU");'>
+</div>
+<div class="absolute bottom-3 left-0 right-0 flex justify-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal dark:bg-white"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal/30 dark:bg-white/30"></div>
+</div>
+</div>
+<div class="flex flex-col gap-1 items-start">
+<h3 class="font-serif text-base tracking-wider text-charcoal dark:text-white uppercase leading-tight">Oliver Peoples</h3>
+<p class="text-xs font-medium text-charcoal-light dark:text-gray-400">Gregory Peck</p>
+<p class="text-sm font-bold text-primary mt-1">$415</p>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-gray-50 dark:bg-zinc-800 rounded-sm overflow-hidden isolate">
+<button class="absolute top-3 right-3 z-20 text-charcoal/40 dark:text-white/40 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="w-full h-full bg-center bg-contain bg-no-repeat transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist rimless luxury sunglasses gold hardware" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCeVLTW0cNZrB2toH3RVPfGqrWUa1Jttak2Eme8THDGrAVFS_EO_zkhbvIXQqP1vGA-IEymoEsxFTv4r_fxut3CIKu9SM_JAJMCeXP-BSYn_LZYA48iFtuUjc54vcFj9MYzyqNDEuluI8bIyzxdG0xvY5mRhZPcvQJi8Yly5AIj3kFBQ6SCCfJEzjtb0aq_p9zbMEJ5ymHmk1J2FupReIu5rxFT29GcXcaoY71duMX2oWzPoIEQleffQ62p1upab5SXfybDVEI1iyY");'>
+</div>
+<div class="absolute bottom-3 left-0 right-0 flex justify-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal dark:bg-white"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal/30 dark:bg-white/30"></div>
+</div>
+</div>
+<div class="flex flex-col gap-1 items-start">
+<h3 class="font-serif text-base tracking-wider text-charcoal dark:text-white uppercase leading-tight">Cartier</h3>
+<p class="text-xs font-medium text-charcoal-light dark:text-gray-400">Panthère de Cartier</p>
+<p class="text-sm font-bold text-primary mt-1">$995</p>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-gray-50 dark:bg-zinc-800 rounded-sm overflow-hidden isolate">
+<button class="absolute top-3 right-3 z-20 text-charcoal/40 dark:text-white/40 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="w-full h-full bg-center bg-contain bg-no-repeat transition-transform duration-700 group-hover:scale-105" data-alt="Oversized square black sunglasses fashion shot" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDm-4yJ4dyACuh9yEaSJSJdnP-_bZIVRcnuf5ByCFk8ge37VG09h25JxGfXNVE77yId3fHdg3z0HIDj8Pu-f1SDvBaWSxGS3TkHbcc6cQ9Vt6ehpzmagihwIidzxan_R1QsiHCvpTdPR80mBXEAYMR5PSd9XUUpTQX6wfD61Gq9R3qPaLDiEAFzvx-ilZ5qj-8PK1VmLB295Cg8Wm0AQ3j3Fsby_Cfmp8pOeKdsYyj5PQakTcQRWSa-wWbcRUsqvofZLJ5L6TNcLF0");'>
+</div>
+<div class="absolute bottom-3 left-0 right-0 flex justify-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal dark:bg-white"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal/30 dark:bg-white/30"></div>
+</div>
+</div>
+<div class="flex flex-col gap-1 items-start">
+<h3 class="font-serif text-base tracking-wider text-charcoal dark:text-white uppercase leading-tight">Tom Ford</h3>
+<p class="text-xs font-medium text-charcoal-light dark:text-gray-400">Hutton Square</p>
+<p class="text-sm font-bold text-primary mt-1">$495</p>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-gray-50 dark:bg-zinc-800 rounded-sm overflow-hidden isolate">
+<button class="absolute top-3 right-3 z-20 text-charcoal/40 dark:text-white/40 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="w-full h-full bg-center bg-contain bg-no-repeat transition-transform duration-700 group-hover:scale-105" data-alt="Clear frame modern glasses with blue light lenses" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCfxzl-XFyBllGciBUYe8o-Qv1e8g2gHtWhmpd1PWCYsWr_DMdyZGR5Z0oFp-bEycqdDcq6KqMk_V7hpLSAIYAw7E3soS_lWlqZpn7zeBDO6IuId7KdoGhLZ94LBAMfO81UdWg_7IrzCRqwlPSIpTY7LtdZsfvMR0SIMfYpTkgRmGw0CviFmAgbo3SxSVwR6PZ6ExLZwA6URRpqVSIc677lZL6LoN5sXRgQl3uDXQ_qgJjGB3NrNx3YPZXtL0AUSS7s5-mUBXAKNJs");'>
+</div>
+<div class="absolute bottom-3 left-0 right-0 flex justify-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal dark:bg-white"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-charcoal/30 dark:bg-white/30"></div>
+</div>
+</div>
+<div class="flex flex-col gap-1 items-start">
+<h3 class="font-serif text-base tracking-wider text-charcoal dark:text-white uppercase leading-tight">Prada</h3>
+<p class="text-xs font-medium text-charcoal-light dark:text-gray-400">Symbole Geometric</p>
+<p class="text-sm font-bold text-primary mt-1">$520</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Nav -->
+<nav class="fixed bottom-0 z-50 w-full bg-background-light/95 dark:bg-background-dark/95 border-t border-gray-100 dark:border-gray-800 pb-safe pt-2 backdrop-blur-md">
+<div class="flex items-end justify-between px-6 pb-2">
+<a class="flex flex-1 flex-col items-center gap-1.5 text-charcoal-light dark:text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="text-[10px] font-medium tracking-wide">Home</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1.5 text-primary" href="#">
+<span class="material-symbols-outlined text-[24px] font-variation-settings-'FILL' 1">eyeglasses</span>
+<span class="text-[10px] font-bold tracking-wide">Catalog</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1.5 text-charcoal-light dark:text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">search</span>
+<span class="text-[10px] font-medium tracking-wide">Search</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1.5 text-charcoal-light dark:text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="text-[10px] font-medium tracking-wide">Profile</span>
+</a>
+</div>
+<!-- Safe area spacing for iOS home indicator -->
+<div class="h-5 w-full"></div>
+</nav>
+</div>
+</body></html>
